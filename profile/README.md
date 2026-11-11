@@ -12,7 +12,8 @@ Not endorsed by or affiliated with [shadcn](https://github.com/shadcn).
 | [emailcn][17] | [![emailcn][18]][17] | [pdfcn][19] | [![pdfcn][20]][19] |
 | [editorcn][21] | [![editorcn][22]][21] | [shadercn][23] | [![shadercn][24]][23] |
 | [mdxcn][25] | [![mdxcn][26]][25] | [snapcn][27] | [![snapcn][28]][27] |
-| [shadcn-form][29] | [![shadcn-form][30]][29] | | |
+| [shadcn-form][29] | [![shadcn-form][30]][29] | [sensory-ui][31] | [![sensory-ui][32]][31] |
+| [pin-ui][33] | [![pin-ui][34]][33] | [transition-kit][35] | [![transition-kit][36]][35] |
 
 We have more to offer in the future. Stay tuned!
 
@@ -45,4 +46,10 @@ We have more to offer in the future. Stay tuned!
 [27]: https://github.com/shadcn-labs/snapcn
 [28]: https://snapcn.dev/og
 [29]: https://github.com/shadcn-labs/form-builder
-[30]: https://shadcn-form.com/meta.png
+[30]: https://github.com/shadcn-labs/form-builder/blob/main/public/meta.png
+[31]: https://github.com/shadcn-labs/sensory-ui
+[32]: https://sensory-ui.com/api/og?file=og-home.png&mode=home
+[33]: https://github.com/shadcn-labs/pin-ui
+[34]: https://github.com/shadcn-labs/pin-ui/blob/main/app/opengraph-image.jpg
+[35]: https://github.com/shadcn-labs/transition-kit
+[36]: https://transition-kit.space/og-image.webp
