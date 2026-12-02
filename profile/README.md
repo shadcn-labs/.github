@@ -33,7 +33,7 @@ We have more to offer in the future. Stay tuned!
 [14]: https://shadcn-cssinjs.vercel.app/og
 [15]: https://github.com/shadcn-labs/mcpcn
 [16]: https://mcpcn-ashy.vercel.app/og.png
-[17]: https://shadcn-remix.com
+[17]: https://github.com/shadcn-labs/shadcn-remix
 [18]: https://www.shadcn-remix.com/og
 [19]: https://github.com/shadcn-labs/pdfcn
 [20]: https://pdfcn.vercel.app/og.png
