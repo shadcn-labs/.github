@@ -12,9 +12,9 @@ Not endorsed by or affiliated with [shadcn](https://github.com/shadcn).
 | [agentcn][11] | [![agentcn][12]][11] | [mcpcn][15] | [![mcpcn][16]][15] |
 | [pdfcn][19] | [![pdfcn][20]][19] | [editorcn][21] | [![editorcn][22]][21] |
 | [shadercn][23] | [![shadercn][24]][23] | [mdxcn][25] | [![mdxcn][26]][25] |
-| [snapcn][27] | [![snapcn][28]][27] | [shadcn-form][29] | [![shadcn-form][30]][29] |
-| [sensory-ui][31] | [![sensory-ui][32]][31] | [pin-ui][33] | [![pin-ui][34]][33] |
-| [evil-buttons][35] | [![evil-buttons][36]][35] | | |
+| [vidcn][41] | [![vidcn][40]][41] | [snapcn][27] | [![snapcn][28]][27] |
+| [shadcn-form][29] | [![shadcn-form][30]][29] | [sensory-ui][31] | [![sensory-ui][32]][31] |
+| [pin-ui][33] | [![pin-ui][34]][33] | [evil-buttons][35] | [![evil-buttons][36]][35] |
 
 We have more to offer in the future. Stay tuned!
 
@@ -57,3 +57,5 @@ We have more to offer in the future. Stay tuned!
 [37]: https://www.shadcn-effect.com/
 [38]: https://www.shadcn-effect.com/og.png
 [39]: https://github.com/shadcn-labs/shadcn-effect
+[40]: https://vidcn.vercel.app/og.png
+[41]: https://github.com/shadcn-labs/vidcn
