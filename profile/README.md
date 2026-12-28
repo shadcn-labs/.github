@@ -8,12 +8,12 @@ Not endorsed by or affiliated with [shadcn](https://github.com/shadcn).
 | :-: | :-: | :-: | :-: |
 | [shadcn-remix][17] | [![shadcn-remix][18]][17] | [shadcn-effect][37] | [![shadcn-effect][38]][39] |
 | [skills][3] | [![skills][4]][3] | [termcn][5] | [![termcn][6]][5] |
-| [pin-ui][33] | [![pin-ui][34]][33] | [ogimagecn][9] | [![ogimagecn][10]][9] |
-| [agentcn][11] | [![agentcn][12]][11] | [mcpcn][15] | [![mcpcn][16]][15] |
-| [pdfcn][19] | [![pdfcn][20]][19] | [editorcn][21] | [![editorcn][22]][21] |
-| [shadercn][23] | [![shadercn][24]][23] | [mdxcn][25] | [![mdxcn][26]][25] |
-| [vidcn][41] | [![vidcn][40]][41] | [snapcn][27] | [![snapcn][28]][27] |
-| [shadcn-form][29] | [![shadcn-form][30]][29] | [sensory-ui][31] | [![sensory-ui][32]][31] |
+| [ogimagecn][9] | [![ogimagecn][10]][9] | [agentcn][11] | [![agentcn][12]][11] |
+| [mcpcn][15] | [![mcpcn][16]][15] | [pdfcn][19] | [![pdfcn][20]][19] |
+| [editorcn][21] | [![editorcn][22]][21] | [shadercn][23] | [![shadercn][24]][23] |
+| [mdxcn][25] | [![mdxcn][26]][25] | [vidcn][41] | [![vidcn][40]][41] |
+| [snapcn][27] | [![snapcn][28]][27] | [shadcn-form][29] | [![shadcn-form][30]][29] |
+| [sensory-ui][31] | [![sensory-ui][32]][31] | [pin-ui][33] | [![pin-ui][34]][33] |
 
 We have more to offer in the future. Stay tuned!
 
